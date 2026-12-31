@@ -2,7 +2,7 @@
 
 **College:** Attralucian Studies  
 **Organisation:** School of Geofinitism  
-**Last updated:** 2026-10-16  
+**Last updated:** 2026-05-14  
 **Total papers:** 11 (0 primary, 11 secondary) | **Total essays:** 64+ (all primary — this college is canonical for all essays)
 
 This file is the complete content registry for the College of Attralucian Studies. Every document in the college is listed with direct links to all three associated files. Use `README.md` for mission context, curated reading orders, and key concept tables.
@@ -154,6 +154,9 @@ This college is the canonical home of all Attralucian essays. Summary and lesson
 | ATT_89 | On the History of Axioms: Provenance, Criteria, and the Evolution of Foundational Commitments | [PDF](essays/ATT_89_on_axioms.pdf) | [Summary](essays/ATT_89_on_axioms_summary.md) | [Lesson](essays/ATT_89_on_axioms_lesson.md) | ✓ |
 | ATT_90 | The Name Is Not the Mathematics: Language, Compression, and the Problem of Mathematical Naming | [PDF](essays/ATT_90_on_mathematical_linguistics.pdf) | [Summary](essays/ATT_90_on_mathematical_linguistics_summary.md) | [Lesson](essays/ATT_90_on_mathematical_linguistics_lesson.md) | ✓ |
 | ATT_91 | On the Greene-Pascal Limit | [PDF](essays/ATT_91_the_greene-pascal_limit.pdf) | [Summary](essays/ATT_91_the_greene-pascal_limit_summary.md) | [Lesson](essays/ATT_91_the_greene-pascal_limit_lesson.md) | ✓ |
+| ATT_92 | The Dynamic Semantic Lattice: a Story of Memory and the Measured Word | [PDF](essays/ATT_92_dynamic_semantic_lattice.pdf) | [Summary](essays/ATT_92_dynamic_semantic_lattice_summary.md) | [Lesson](essays/ATT_92_dynamic_semantic_lattice_lesson.md) | ✓ |
+| ATT_93 | The Licence and the Line: On Recorde's Equals Sign and the Path to Infinity | [PDF](essays/ATT_93_the_licence_and_the_line.pdf) | [Summary](essays/ATT_93_the_licence_and_the_line_summary.md) | [Lesson](essays/ATT_93_the_licence_and_the_line_lesson.md) | ✓ |
+| ATT_94 | The Compass and the Word: Meaning, Measurement, and Authority | [PDF](essays/ATT_94_the_compass_and_the_word.pdf) | [Summary](essays/ATT_94_the_compass_and_the_word_summary.md) | [Lesson](essays/ATT_94_the_compass_and_the_word_lesson.md) | ✓ |
 
 
 ## Monographs
@@ -193,6 +196,8 @@ This college is the canonical home of all Attralucian essays. Summary and lesson
 | M31 | [Finite Representation and Interactional Extent: From the prototype metre to the compressed parsec](./monographs/M31_finite_representation_and_interactional_extent_summary.md) | [M31-L](./monographs/M31_finite_representation_and_interactional_extent_lesson.md) | [PDF](./monographs/M31_finite_representation_and_interactional_extent.pdf) | P2, P5 | Foundational measurement monograph | ✓ |
 | M32 | [A Theory of Finite Representation, Part II: Finite Reports, Accounts and Operational Insufficiency](./monographs/M32_theory_of_finite_representation_part_2_summary.md) | [M32-L](./monographs/M32_theory_of_finite_representation_part_2_lesson.md) | [PDF](./monographs/M32_theory_of_finite_representation_part_2.pdf) | P2, P5 | Foundational FSM monograph (Part II of A Theory of Finite Representation) | ✓ |
 | M33 | [A Theory of Finite Representation, Part III: The Geofinite Audit](./monographs/M33_theory_of_finite_representation_part_3_summary.md) | [M33-L](./monographs/M33_theory_of_finite_representation_part_3_lesson.md) | [PDF](./monographs/M33_theory_of_finite_representation_part_3.pdf) | P2, P5 | Foundational FSM monograph (Part III of A Theory of Finite Representation) — Geofinite audit method, ZFC axiom inspection, mathematical objects and bridges | ✓ |
+| M34 | [The Geometry of Interaction: Visualising Large Language Models as Dynamical Adaptive Feedback Systems](./monographs/M34_geometry_of_interaction_summary.md) | [M34-L](./monographs/M34_geometry_of_interaction_lesson.md) | [PDF](./monographs/M34_geometry_of_interaction.pdf) | P3, P4 | Standalone monograph (Corpus Ancora Press) — DSL spheres, projection cones, coupled convergence and the imputed measuring window | ✓ |
+| M35 | [From Ratio to Referent: Pointing, Unity, Abstraction and the Dynamical Foundations of Symbolic Agreement](./monographs/M35_ratio_to_referent_summary.md) | [M35-L](./monographs/M35_ratio_to_referent_lesson.md) | [PDF](./monographs/M35_ratio_to_referent.pdf) | P2, P5 | Foundational exploratory monograph (Corpus Ancora Press) — ratio holders, abstraction as reassignment, pointing, testament and consensus | ✓ |
 ---
 
 ## Pensées
@@ -216,6 +221,7 @@ This college is the canonical home of all Attralucian essays. Summary and lesson
 | PE15 | Finite Symbolic Perturbations in Chained Language Handlers | [PDF](pensees/PE15_on_chained_language_handlers.pdf) | [Summary](pensees/PE15_on_chained_language_handlers_summary.md) | — | ✓ |
 | PE16 | Measured Dynamical Extent: From Substance to Stability | [PDF](pensees/PE16_on_measured_dynamical_extent.pdf) | [Summary](pensees/PE16_on_measured_dynamical_extent_summary.md) | — | ✓ |
 | PE17 | Practising Uncertainty in an Evolving Corpus | [PDF](pensees/PE17_practising_uncertainty.pdf) | [Summary](pensees/PE17_practising_uncertainty_summary.md) | — | ✓ |
+| PE18 | What a Mathematical Name Lets Us Do: Generonic Naming and Licensed Translation | [PDF](pensees/PE18_naming_and_translation.pdf) | [Summary](pensees/PE18_naming_and_translation_summary.md) | — | ✓ |
 
 ## Stubs
 
